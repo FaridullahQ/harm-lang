@@ -1,0 +1,2 @@
+# Harm Language Interpreter dependencies
+# Currently none, but Python 3.10+ is required

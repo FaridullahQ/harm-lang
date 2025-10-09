@@ -1,0 +1,53 @@
+# === Variables & Input Simulation ===
+let num1 be 15
+let num2 be 5
+
+say "📊 Basic Calculator Starting..."
+say "Numbers: " plus num1 plus " and " plus num2
+
+# === Define arithmetic functions ===
+
+define a function called add_numbers with inputs a and b
+    return a plus b
+end
+
+define a function called subtract_numbers with inputs a and b
+    return a minus b
+end
+
+define a function called mul_numbers with inputs a and b
+    return a multiply b
+end
+
+define a function called div_numbers with inputs a and b
+    if b is equal to 0 then
+        say "❌ Cannot divide by zero!"
+        return 0
+    else
+        return a divided by b
+    end
+end
+
+# === Perform calculations ===
+let sum be add_numbers num1 and num2
+let difference be subtract_numbers num1 and num2
+let product be mul_numbers num1 and num2
+let quotient be div_numbers num1 and num2
+
+# === Display results ===
+say "✅ The sum is: " plus sum
+say "✅ The difference is: " plus difference
+say "✅ The product is: " plus product
+say "✅ The quotient is: " plus quotient
+
+# === Use results in further logic ===
+if quotient is greater than 2 then
+    say "📈 The quotient is greater than 2"
+else
+    say "📉 The quotient is less than or equal to 2"
+end
+
+# === Repeat output demonstration ===
+repeat 3 times
+    say "🔁 Calculation complete!"
+end

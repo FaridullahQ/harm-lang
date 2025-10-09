@@ -1,0 +1,60 @@
+# === Variables & Arithmetic ===
+let name be "Harm Bi Bi"
+let year be 2025
+say "Hello " plus name
+say "The current year is " plus year
+
+# === Auto-print simple math (no 'say' needed) ===
+5 plus 10
+20 multiply 2
+"Concatenated " plus "text!"
+
+# === If / Else conditionals ===
+if year is greater than 2020 then
+    say "✅ We are in the future!"
+else
+    say "❌ We are in the past!"
+end
+
+# === Repeat Loop ===
+repeat 3 times
+    say "🔁 This will print 3 times!"
+end
+
+# === Define a simple function ===
+define a function called add with inputs a and b
+    return a plus b
+end
+
+# === Define a function that uses another ===
+define a function called double_sum with inputs x and y
+    let total be add x and y
+    return total multiply 2
+end
+
+# === Call functions & store results ===
+let total be add 5 and 10
+say "5 + 10 = " plus total
+
+let doubled be double_sum 5 and 10
+say "Double of sum is " plus doubled
+
+# === Use function call directly in expressions ===
+say "Direct sum: " plus add 20 and 22
+
+# === Combine everything ===
+if add 2 and 3 is equal to 5 then
+    say "✅ Math still works!"
+else
+    say "❌ Something is broken."
+end
+
+# === Nested function call in expression ===
+say "Double of (3 + 7): " plus double_sum 3 and 7
+
+# === Function result used directly in auto-print ===
+add 100 and 200
+
+# === Variable + function combination ===
+let future be add year and 5
+say "The year in 5 years will be " plus future

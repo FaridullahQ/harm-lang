@@ -1,0 +1,14 @@
+[project]
+name = "harm-lang"
+version = "1.0.0"
+description = "Harm: a human-readable, English-like programming language implemented in Python."
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "Faridullah Qaderi" }]
+license = "MIT"
+
+[project.scripts]
+harm = "harm_cli:main"
+
+[tool.setuptools]
+py-modules = ["harm_cli", "harm_lexer", "harm_parser", "harm_interpreter"]
