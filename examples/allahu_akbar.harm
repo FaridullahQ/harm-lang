@@ -1,0 +1,16 @@
+# 🌙 Simple Harm Language Program
+# Demonstrates variables, printing, and a loop
+
+# === Define a message ===
+let message be "Allahu Akbar"
+
+# === Print it once ===
+say message
+
+# === Print it multiple times ===
+repeat 5 times
+    say message
+end
+
+# === Add a final statement ===
+say "✅ Program finished!"
